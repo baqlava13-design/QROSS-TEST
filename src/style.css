@@ -34,3 +34,7 @@
 .language-switch {font-size:13px;font-weight:700;color:#172e4d;text-decoration:none;border:1px solid #d5dce5;border-radius:6px;padding:7px 10px;white-space:nowrap;margin-left:10px;}
 .language-switch:hover,.language-switch:focus-visible {border-color:#d52b37;color:#d52b37;}
 @media(max-width:850px){.language-switch{margin-left:auto;margin-right:8px;}}
+
+/* Four service cards on homepage; Expertise retains existing three-column layout */
+@media(min-width:681px){.service-grid.four{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:680px){.service-grid.four{grid-template-columns:1fr;}}
