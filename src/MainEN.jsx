@@ -11,7 +11,7 @@ const SERVICES=[
  {title:'Digital Marketing Support',desc:'Support with SEO, social media, content management and online campaigns.',icon:Search},
  {title:'Data & Backoffice',desc:'Data entry, CRM management and operational support.',icon:Database},
  {title:'Social Media Management',desc:'Social channel management, content planning, publishing, community management and reporting.',icon:MessageCircle},
- {title:'Other Business Support',desc:'Flexible business support tailored to your processes.',icon:BriefcaseBusiness},
+
 ];
 function go(url){window.location.href=url}
 function Header(){const[open,setOpen]=useState(false);return <header className="site-header"><div className="container nav"><a className="logo" href="/en/" aria-label="Qrossborder home"><img src="/logo.png" alt="Qrossborder"/></a><nav className={open?'links open':'links'} aria-label="Main navigation"><a href="/en/">Home</a><a href="/en/expertise/">Expertise</a><a href="/en/werken-bij/">Careers</a><a href="/en/#contact">Contact</a></nav><a className="btn btn-red nav-cta" href="/en/#contact">Schedule an introduction <ArrowRight size={16}/></a><a className="language-switch" href={window.location.pathname.replace(/^\/en(?=\/|$)/,"")||"/"} aria-label="Schakel naar Nederlands">NL</a><button className="mobile-menu" aria-label="Menu" aria-expanded={open} onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button></div></header>}
