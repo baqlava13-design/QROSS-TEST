@@ -38,3 +38,5 @@
 /* Four service cards on homepage; Expertise retains existing three-column layout */
 @media(min-width:681px){.service-grid.four{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:680px){.service-grid.four{grid-template-columns:1fr;}}
+.service-grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.service-card ul{padding-left:18px;font-size:14px;line-height:1.65;margin-bottom:0}.center-cta{text-align:center;margin-top:28px}.pilot-intro{background:#f5f7fb}.career-note{max-width:850px;margin:28px auto 0;line-height:1.6;text-align:center}.nav{gap:16px}.links{gap:20px}.logo img{width:190px}@media(max-width:700px){.service-grid.four{grid-template-columns:1fr}.logo img{width:160px}}
+@media(max-width:900px){.links{gap:16px}.nav{gap:12px}} 
