@@ -1,13 +1,21 @@
-# Qrossborder V2.1
-React/Vite source. Dutch default at /, English at /en/. Existing /nl/ paths and /werken-bij/ remain accessible. Vercel SPA rewrites retained.
+# Qrossborder — schone website
 
-## Deploy
-1. Back up the current repository and deploy this version to a preview branch first.
-2. Run `npm install` and `npm run build`. Output: dist.
-3. Set VITE_WEB3FORMS_ACCESS_KEY to the existing Web3Forms key in deployment environment.
-4. Test desktop/mobile navigation, language switching, all four pages in both languages, and real pilot/candidate form delivery before production.
+Drie pagina's: `/`, `/expertise/`, `/werken-bij/`. Contact is een anker naar `/#contact`.
 
-The build could not be executed in the editing environment because npm registry DNS was unavailable. No live form submission or browser testing was performed. Existing logo, photos, contact details and CSS retained. Compensation is not advertised pending payroll verification. Review privacy notice and data processing terms before launch.
+## Installatie en build
 
-## V2.2 corporate design
-Dutch remains primary; English routes, logo, photography, services and Web3Forms integration retained. Corporate navy hero, restrained red accents, structured cards and responsive navigation. Run npm install and npm run build before deploying.
+```bash
+npm install
+npm run build
+npm run dev
+```
+
+Railway: Build command `npm run build`. Voor een statische Vite-site: start command `npx vite preview --host 0.0.0.0 --port $PORT` (of gebruik een statische hostinginstelling). De Web3Forms-key is overgenomen uit de bestaande broncode. Test de formulieren na publicatie.
+
+## Afbeeldingen
+
+De oorspronkelijke `homepage.webp` (705×480 px) is hergebruikt om de bestaande uitstraling te bewaren. Dit is **geen** nieuw high-resolution bronbestand. Vervang `public/images/homepage.webp` door een scherp origineel (bij voorkeur 1600px breed of groter) voordat je definitief publiceert. Alle drie de hero's gebruiken momenteel diezelfde afbeelding; je kunt per pagina een andere bron toevoegen.
+
+## Veilig publiceren
+
+Maak eerst een back-up. Upload de inhoud van deze ZIP naar de **bestaande** GitHub-repository; verwijder de repository of Railway-service niet. Controleer de build, alle drie routes en beide formulieren.
