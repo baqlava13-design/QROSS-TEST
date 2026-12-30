@@ -102,21 +102,21 @@ summary .num,summary:after{flex:none;white-space:nowrap}
 .bar .wa:hover svg{filter:brightness(.85)}
 @media(max-width:1000px){.bar .actions{gap:4px}.bar .lang{padding-left:6px;border:0}}
 @media(max-width:430px){.bar .actions{gap:0}.bar .brand img{width:clamp(115px,calc(90vw - 165px),160px)}.bar .wa svg{width:24px;height:24px}}
-/* Qrossborder ribbon — artwork confined to the unlettered side of the banner */
-.hero,.ink{background-color:#04152b}
-.hero .wrap{position:relative;z-index:1}
-.hero:before,.ink:before,.qf-band:before{content:"";position:absolute;pointer-events:none;background:url("/images/ribbon.webp") left center/auto 100% no-repeat;aspect-ratio:2.32;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 80%,transparent)}
-.hero:before{width:min(47vw,817px);bottom:-3%;left:29%;mask-image:linear-gradient(90deg,transparent,#000 32%,#000 74%,transparent),linear-gradient(0deg,#000 48%,transparent 99%);mask-composite:intersect}
-.hero:after{background:linear-gradient(90deg,#04152b 0%,#04152b 23%,rgba(4,21,43,.96) 32%,rgba(4,21,43,.84) 42%,rgba(4,21,43,.32) 56%,transparent 69%),linear-gradient(0deg,#04152b 0%,transparent 25%)}
-.strip{background:#04152b;border-top:1px solid #ffffff30}
-.ink,.qf-band{isolation:isolate;position:relative;overflow:hidden}
-.ink:before{z-index:-1;bottom:-4%;right:-18%;width:48%;opacity:.28}
-footer.qf .qf-band{background:#04152b}
-.qf-band:before{z-index:-1;width:310px;left:45%;top:50%;transform:translateY(-50%)}
-@media(min-width:701px) and (max-width:1100px){
-.hero:after{background:linear-gradient(90deg,#04152b 32%,rgba(4,21,43,.92) 44%,rgba(4,21,43,.65) 53%,transparent 68%),linear-gradient(0deg,#04152b,transparent 23%)}
-.hero:before{left:42%;width:52%}}
+/* Subtle ribbon artwork in the negative space below the hero */
+:is(#tarieven,#diensten,#rollen,#aanpak,#proces,#werkwijze,.ink,.qf-band){position:relative;isolation:isolate;overflow:clip}
+:is(#tarieven,#diensten,#rollen,#aanpak,#proces,#werkwijze,.ink,.qf-band)::before{
+ content:"";position:absolute;z-index:-1;pointer-events:none;
+ width:clamp(435px,47vw,860px);aspect-ratio:2.28;right:-5%;top:-2%;
+ background:url("/images/ribbon.webp") left center/auto 100% no-repeat;
+ filter:invert(1) hue-rotate(180deg) brightness(1.11);
+ mix-blend-mode:multiply;opacity:.23;
+ mask-image:radial-gradient(ellipse 52% 50% at 45% 48%,black 25%,transparent 100%)}
+:is(#aanpak,#proces,#werkwijze)::before{left:-15%;top:auto;bottom:-14%;transform:scaleX(-1);opacity:.12}
+:is(.ink,.qf-band)::before{filter:none;mix-blend-mode:screen;opacity:.24}
+.ink::before{right:-13%;top:auto;bottom:-8%}
+.qf-band::before{width:300px;right:36%;top:50%;transform:translateY(-50%)}
 @media(max-width:700px){
-.hero:after{background:linear-gradient(180deg,transparent 34%,rgba(4,21,43,.2) 47%,rgba(4,21,43,.95) 77%,#04152b 99%)}
-.hero:before{width:clamp(175px,54vw,290px);right:-10%;left:auto;top:clamp(100px,28vw,175px);bottom:auto;mask-image:linear-gradient(90deg,transparent,#000 32%,#000 74%,transparent),linear-gradient(0deg,transparent,#000 23%,#000 56%,transparent);mask-composite:intersect}
-.qf-band:before{left:39%;width:38%;opacity:.75}.ink:before{opacity:.15;width:95%;right:-44%}}
+ :is(#tarieven,#diensten,#rollen)::before{width:310px;right:-39px;top:-9px;opacity:.14}
+ :is(#aanpak,#proces,#werkwijze)::before{left:-110px;bottom:-12px}
+ .ink::before{width:350px;right:-90px;opacity:.14}
+ .qf-band::before{width:160px;right:23%;opacity:.18}}
