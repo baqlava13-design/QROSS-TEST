@@ -97,3 +97,7 @@ summary .num,summary:after{flex:none;white-space:nowrap}
 .bar nav.open{max-height:calc(100dvh - 68px);overflow-y:auto}
 }
 .strip .wrap a b{font:inherit;font-weight:600}
+.bar .wa{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none}
+.bar .wa:hover svg{filter:brightness(.85)}
+@media(max-width:1000px){.bar .actions{gap:4px}.bar .lang{padding-left:6px;border:0}}
+@media(max-width:430px){.bar .actions{gap:0}.bar .brand img{width:clamp(115px,calc(90vw - 165px),160px)}.bar .wa svg{width:32px;height:32px}}
