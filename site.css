@@ -96,3 +96,4 @@ summary .num,summary:after{flex:none;white-space:nowrap}
 .qf .qf-areas a{hyphens:manual}
 .bar nav.open{max-height:calc(100dvh - 68px);overflow-y:auto}
 }
+.strip .wrap a b{font:inherit;font-weight:600}
