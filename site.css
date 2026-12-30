@@ -102,21 +102,24 @@ summary .num,summary:after{flex:none;white-space:nowrap}
 .bar .wa:hover svg{filter:brightness(.85)}
 @media(max-width:1000px){.bar .actions{gap:4px}.bar .lang{padding-left:6px;border:0}}
 @media(max-width:430px){.bar .actions{gap:0}.bar .brand img{width:clamp(115px,calc(90vw - 165px),160px)}.bar .wa svg{width:24px;height:24px}}
-/* Subtle ribbon artwork in the negative space below the hero */
+/* Broad ribbon across the content beneath the hero. */
 :is(#tarieven,#diensten,#rollen,#aanpak,#proces,#werkwijze,.ink,.qf-band){position:relative;isolation:isolate;overflow:clip}
 :is(#tarieven,#diensten,#rollen,#aanpak,#proces,#werkwijze,.ink,.qf-band)::before{
  content:"";position:absolute;z-index:-1;pointer-events:none;
- width:clamp(435px,47vw,860px);aspect-ratio:2.28;right:-5%;top:-2%;
+ width:min(120%,2100px);aspect-ratio:2.28;left:50%;top:46%;transform:translate(-50%,-50%);
  background:url("/images/ribbon.webp") left center/auto 100% no-repeat;
- filter:invert(1) hue-rotate(180deg) brightness(1.11);
- mix-blend-mode:multiply;opacity:.53;
- mask-image:radial-gradient(ellipse 52% 50% at 45% 48%,black 38%,transparent 100%)}
-:is(#aanpak,#proces,#werkwijze)::before{left:-15%;top:auto;bottom:-14%;transform:scaleX(-1);opacity:.28}
-:is(.ink,.qf-band)::before{filter:none;mix-blend-mode:screen;opacity:.46}
-.ink::before{right:-13%;top:auto;bottom:-8%}
-.qf-band::before{width:300px;right:36%;top:50%;transform:translateY(-50%)}
+ filter:invert(1) hue-rotate(180deg) brightness(1.09);
+ mix-blend-mode:multiply;opacity:.5;
+ mask-image:linear-gradient(180deg,transparent,#000 15%,#000 85%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 87%,transparent);mask-composite:intersect}
+:is(#aanpak,#proces,#werkwijze)::before{transform:translate(-50%,-50%) scaleX(-1);opacity:.24;top:50%}
+:is(.ink,.qf-band)::before{filter:none;mix-blend-mode:screen;opacity:.36}
+.ink::before{left:68%;top:52%}
+.qf-band::before{width:300px;left:54%;top:50%}
+@media(max-width:900px){
+ :is(#tarieven,#diensten,#rollen,#aanpak,#proces,#werkwijze,.ink)::before{width:165%;opacity:.4}
+}
 @media(max-width:700px){
- :is(#tarieven,#diensten,#rollen)::before{width:310px;right:-39px;top:-9px;opacity:.32}
- :is(#aanpak,#proces,#werkwijze)::before{left:-110px;bottom:-12px}
- .ink::before{width:350px;right:-90px;opacity:.32}
- .qf-band::before{width:160px;right:23%;opacity:.35}}
+ :is(#tarieven,#diensten,#rollen)::before{width:225%;left:58%;top:28%;opacity:.46}
+ :is(#aanpak,#proces,#werkwijze)::before{width:235%;top:55%;opacity:.24}
+ .ink::before{width:230%;top:70%;opacity:.26}
+ .qf-band::before{width:160px;left:56%;opacity:.35}}
