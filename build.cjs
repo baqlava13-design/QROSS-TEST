@@ -1,6 +1,9 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const files = [
+  "favicon.ico",
+  "favicon-48.png",
+  "apple-touch-icon.png",
   "app.js",
   "en/careers/index.html",
   "en/expertise/index.html",
