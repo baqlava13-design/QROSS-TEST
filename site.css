@@ -109,14 +109,14 @@ summary .num,summary:after{flex:none;white-space:nowrap}
  width:clamp(435px,47vw,860px);aspect-ratio:2.28;right:-5%;top:-2%;
  background:url("/images/ribbon.webp") left center/auto 100% no-repeat;
  filter:invert(1) hue-rotate(180deg) brightness(1.11);
- mix-blend-mode:multiply;opacity:.23;
- mask-image:radial-gradient(ellipse 52% 50% at 45% 48%,black 25%,transparent 100%)}
-:is(#aanpak,#proces,#werkwijze)::before{left:-15%;top:auto;bottom:-14%;transform:scaleX(-1);opacity:.12}
-:is(.ink,.qf-band)::before{filter:none;mix-blend-mode:screen;opacity:.24}
+ mix-blend-mode:multiply;opacity:.53;
+ mask-image:radial-gradient(ellipse 52% 50% at 45% 48%,black 38%,transparent 100%)}
+:is(#aanpak,#proces,#werkwijze)::before{left:-15%;top:auto;bottom:-14%;transform:scaleX(-1);opacity:.28}
+:is(.ink,.qf-band)::before{filter:none;mix-blend-mode:screen;opacity:.46}
 .ink::before{right:-13%;top:auto;bottom:-8%}
 .qf-band::before{width:300px;right:36%;top:50%;transform:translateY(-50%)}
 @media(max-width:700px){
- :is(#tarieven,#diensten,#rollen)::before{width:310px;right:-39px;top:-9px;opacity:.14}
+ :is(#tarieven,#diensten,#rollen)::before{width:310px;right:-39px;top:-9px;opacity:.32}
  :is(#aanpak,#proces,#werkwijze)::before{left:-110px;bottom:-12px}
- .ink::before{width:350px;right:-90px;opacity:.14}
- .qf-band::before{width:160px;right:23%;opacity:.18}}
+ .ink::before{width:350px;right:-90px;opacity:.32}
+ .qf-band::before{width:160px;right:23%;opacity:.35}}
