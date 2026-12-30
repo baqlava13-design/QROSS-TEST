@@ -11,6 +11,7 @@ const files = [
   "expertise/index.html",
   "images/careers-800.webp",
   "images/careers.webp",
+  "images/ribbon.webp",
   "images/expertise-800.webp",
   "images/expertise.webp",
   "images/founder-ian-yanmaz.jpg",
