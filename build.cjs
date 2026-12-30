@@ -26,3 +26,11 @@ for (const file of files) {
   fs.mkdirSync(path.dirname(dest), {recursive: true});
   fs.copyFileSync(file, dest);
 }
+// Web3Forms uses a public form key, configured through the original Railway variable.
+const key = (process.env.VITE_WEB3FORMS_ACCESS_KEY || '').trim();
+if (!/^[a-zA-Z0-9_-]+$/.test(key)) throw Error('Missing or invalid VITE_WEB3FORMS_ACCESS_KEY');
+for (const file of files.filter(f => f.endsWith('.html'))) {
+  const dest = path.join('dist', file);
+  const html = fs.readFileSync(dest, 'utf8');
+  fs.writeFileSync(dest, html.replace('name="access_key" value=""', 'name="access_key" value="' + key + '"'));
+}
